@@ -1,0 +1,12 @@
+react
+typescript
+vite
+tailwindcss
+lucide-react
+python
+scikit-learn
+numpy
+vitest
+playwright
+github-pages
+github-actions
